@@ -1,5 +1,7 @@
 # 🎵 YTunes
 
+![YTunes screenshot](image.png)
+
 Terminal YouTube music player with a live waveform visualizer, synced lyrics, and a colorful TUI.
 
 ```
